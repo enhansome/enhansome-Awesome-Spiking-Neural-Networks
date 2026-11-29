@@ -429,7 +429,7 @@ If you own or find some overlooked SNN papers, you can add them to this document
 
 **Arxiv**
 
-* Scalable MatMul-free Language Modeling. \[[paper](https://arxiv.org/pdf/2406.02528)] \[[code](https://github.com/ridgerchu/matmulfreellm) ⭐ 3,102 | 🐛 24 | 🌐 Python | 📅 2026-09-06]
+* Scalable MatMul-free Language Modeling. \[[paper](https://arxiv.org/pdf/2406.02528)] \[[code](https://github.com/ridgerchu/matmulfreellm) ⭐ 3,103 | 🐛 24 | 🌐 Python | 📅 2026-09-06]
 * Spikformer V2: Join the High Accuracy Club on ImageNet with an SNN Ticket. \[[paper](https://arxiv.org/pdf/2401.02020.pdf)] \[[code](https://github.com/ZK-Zhou/spikformer) ⭐ 422 | 🐛 18 | 🌐 Python | 📅 2024-01-23]
 * QKFormer: Hierarchical Spiking Transformer using Q-K Attention. \[[paper](https://arxiv.org/pdf/2403.16552.pdf)] \[[code](https://github.com/zhouchenlin2096/QKFormer) ⭐ 150 | 🐛 8 | 🌐 Python | 📅 2026-05-25]
 * Brain-Inspired Spiking Neural Networks for Industrial Fault Diagnosis: A Survey, Challenges, and Opportunities. [paper](https://doi.org/10.48550/arXiv.2401.02429)
@@ -493,7 +493,7 @@ If you own or find some overlooked SNN papers, you can add them to this document
 **Arxiv**
 
 * SpikeGPT: Generative Pre-trained Language Model with Spiking Neural Networks \[[paper](https://arxiv.org/abs/2302.13939)] \[[code](https://github.com/ridgerchu/SpikeGPT) ⚠️ Archived]
-* Spikingformer: Spike-driven Residual Learning for Transformer-based Spiking Neural Network \[[paper](https://arxiv.org/abs/2304.11954)] \[[code](https://github.com/zhouchenlin2096/Spikingformer) ⭐ 156 | 🐛 7 | 🌐 Python | 📅 2026-04-16]
+* Spikingformer: Spike-driven Residual Learning for Transformer-based Spiking Neural Network \[[paper](https://arxiv.org/abs/2304.11954)] \[[code](https://github.com/zhouchenlin2096/Spikingformer) ⭐ 157 | 🐛 7 | 🌐 Python | 📅 2026-04-16]
 * Enhancing the Performance of Transformer-based Spiking Neural Networks by Improved Downsampling with Precise Gradient Backpropagation \[[paper](https://arxiv.org/abs/2305.05954)] \[[code](https://github.com/zhouchenlin2096/Spikingformer-CML) ⭐ 49 | 🐛 1 | 🌐 Python | 📅 2026-04-16]
 * Training Full Spike Neural Networks via Auxiliary Accumulation Pathway \[[paper](https://arxiv.org/pdf/2301.11929.pdf)]
 * MSS-DepthNet: Depth Prediction with Multi-Step Spiking Neural Network \[[paper](https://arxiv.org/abs/2211.12156)]
@@ -558,4 +558,4 @@ If you find this repo useful, please consider citing:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
