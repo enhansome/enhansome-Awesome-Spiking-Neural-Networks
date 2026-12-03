@@ -154,7 +154,7 @@
                 "open_issues": 1,
                 "owner": "fanliangwei",
                 "repo": "Multisynaptic-spiking-neurons",
-                "stars": 38,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-08-28T17:40:30.677Z"
@@ -870,7 +870,7 @@
                 "open_issues": 31,
                 "owner": "BrainCog-X",
                 "repo": "Brain-Cog",
-                "stars": 680,
+                "stars": 681,
                 "topics": [
                   "brain-inspired-ai",
                   "brain-inspired-computation",
@@ -1729,8 +1729,8 @@
                 "id": 228557692,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T08:02:04Z",
-                "open_issues": 128,
+                "last_commit": "2026-12-02T09:19:52Z",
+                "open_issues": 126,
                 "owner": "fangwei123456",
                 "repo": "spikingjelly",
                 "stars": 2190,
@@ -1757,8 +1757,8 @@
                 "id": 228557692,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T08:02:04Z",
-                "open_issues": 128,
+                "last_commit": "2026-12-02T09:19:52Z",
+                "open_issues": 126,
                 "owner": "fangwei123456",
                 "repo": "spikingjelly",
                 "stars": 2190,
@@ -2513,7 +2513,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:13:53.142Z",
+    "last_updated": "2026-12-03T05:30:20.844Z",
     "original_repository_info": {
       "archived": false,
       "description": "A paper list of spiking neural networks, including papers, codes, and related websites.  本仓库收集脉冲神经网络相关的顶会顶刊以及CNS论文和代码，正在持续更新中。",
@@ -2525,7 +2525,7 @@
       "open_issues": 3,
       "owner": "TheBrainLab",
       "repo": "Awesome-Spiking-Neural-Networks",
-      "stars": 863,
+      "stars": 864,
       "topics": [
         "3rd-generation-of-artificial-neural-networks",
         "awesome",
